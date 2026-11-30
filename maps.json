@@ -1760,6 +1760,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_season.webp"
   },
   {
+    "name": "de_season_d",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_season_d.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_season_d.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_season_d.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_season_d.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_season_d.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_season_d.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_season_d.webp"
+  },
+  {
     "name": "de_season_d_prefab",
     "src": "https://newpage-community.github.io/csgo-map-images/images/de_season_d_prefab.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/de_season_d_prefab.jpg",
