@@ -7580,6 +7580,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_iluvprok_global.webp"
   },
   {
+    "name": "kz_imaginary",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_imaginary.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_imaginary.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_imaginary.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_imaginary.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_imaginary.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_imaginary.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_imaginary.webp"
+  },
+  {
     "name": "kz_imaginary_final",
     "src": "https://newpage-community.github.io/csgo-map-images/images/kz_imaginary_final.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/kz_imaginary_final.jpg",
