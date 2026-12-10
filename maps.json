@@ -750,6 +750,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/cs_italy_cs16hd.webp"
   },
   {
+    "name": "cs_italy_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/cs_italy_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/cs_italy_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/cs_italy_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/cs_italy_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/cs_italy_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/cs_italy_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/cs_italy_hex.webp"
+  },
+  {
     "name": "cs_mansion_classic",
     "src": "https://newpage-community.github.io/csgo-map-images/images/cs_mansion_classic.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/cs_mansion_classic.jpg",
@@ -838,6 +848,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/cs_office_classic2.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/cs_office_classic2.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/cs_office_classic2.webp"
+  },
+  {
+    "name": "cs_office_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/cs_office_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/cs_office_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/cs_office_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/cs_office_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/cs_office_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/cs_office_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/cs_office_hex.webp"
   },
   {
     "name": "cs_renovation",
@@ -960,6 +980,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_ancient.webp"
   },
   {
+    "name": "de_ancient_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_ancient_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_ancient_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_ancient_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_ancient_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_ancient_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_ancient_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_ancient_hex.webp"
+  },
+  {
     "name": "de_anubis",
     "src": "https://newpage-community.github.io/csgo-map-images/images/de_anubis.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/de_anubis.jpg",
@@ -968,6 +998,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_anubis.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_anubis.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_anubis.webp"
+  },
+  {
+    "name": "de_anubis_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_anubis_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_anubis_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_anubis_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_anubis_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_anubis_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_anubis_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_anubis_hex.webp"
   },
   {
     "name": "de_aztec",
@@ -1070,6 +1110,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_cache.webp"
   },
   {
+    "name": "de_cache_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_cache_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_cache_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_cache_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_cache_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_cache_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_cache_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_cache_hex.webp"
+  },
+  {
     "name": "de_canals",
     "src": "https://newpage-community.github.io/csgo-map-images/images/de_canals.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/de_canals.jpg",
@@ -1118,6 +1168,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_cbble_csgo.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_cbble_csgo.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_cbble_csgo.webp"
+  },
+  {
+    "name": "de_cbble_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_cbble_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_cbble_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_cbble_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_cbble_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_cbble_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_cbble_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_cbble_hex.webp"
   },
   {
     "name": "de_chateau_cs2",
@@ -1178,6 +1238,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_dust2_cyberpunk.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_dust2_cyberpunk.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_dust2_cyberpunk.webp"
+  },
+  {
+    "name": "de_dust2_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_dust2_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_dust2_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_dust2_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_dust2_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_dust2_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_dust2_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_dust2_hex.webp"
   },
   {
     "name": "de_dust2_n",
@@ -1318,6 +1388,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_inferno_cso2.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_inferno_cso2.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_inferno_cso2.webp"
+  },
+  {
+    "name": "de_inferno_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_inferno_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_inferno_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_inferno_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_inferno_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_inferno_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_inferno_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_inferno_hex.webp"
   },
   {
     "name": "de_inferno_minecraft",
@@ -1480,6 +1560,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_mirage_cyberpunk.webp"
   },
   {
+    "name": "de_mirage_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_mirage_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_mirage_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_mirage_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_mirage_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_mirage_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_mirage_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_mirage_hex.webp"
+  },
+  {
     "name": "de_mist",
     "src": "https://newpage-community.github.io/csgo-map-images/images/de_mist.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/de_mist.jpg",
@@ -1570,6 +1660,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_nuke_cyberpunk.webp"
   },
   {
+    "name": "de_nuke_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_nuke_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_nuke_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_nuke_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_nuke_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_nuke_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_nuke_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_nuke_hex.webp"
+  },
+  {
     "name": "de_nuke_night",
     "src": "https://newpage-community.github.io/csgo-map-images/images/de_nuke_night.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/de_nuke_night.jpg",
@@ -1608,6 +1708,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_overpass_cyberpunk.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_overpass_cyberpunk.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_overpass_cyberpunk.webp"
+  },
+  {
+    "name": "de_overpass_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_overpass_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_overpass_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_overpass_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_overpass_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_overpass_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_overpass_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_overpass_hex.webp"
   },
   {
     "name": "de_palacio",
@@ -1880,6 +1990,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_train_cyberpunk.webp"
   },
   {
+    "name": "de_train_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_train_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_train_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_train_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_train_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_train_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_train_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_train_hex.webp"
+  },
+  {
     "name": "de_tulip",
     "src": "https://newpage-community.github.io/csgo-map-images/images/de_tulip.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/de_tulip.jpg",
@@ -1928,6 +2048,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_vertigo.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_vertigo.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_vertigo.webp"
+  },
+  {
+    "name": "de_vertigo_hex",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/de_vertigo_hex.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/de_vertigo_hex.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/de_vertigo_hex.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/de_vertigo_hex.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/de_vertigo_hex.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/de_vertigo_hex.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/de_vertigo_hex.webp"
   },
   {
     "name": "de_warden",
