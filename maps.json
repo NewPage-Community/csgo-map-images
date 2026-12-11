@@ -16480,6 +16480,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/mg_negative.webp"
   },
   {
+    "name": "mg_nightterrors",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/mg_nightterrors.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/mg_nightterrors.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/mg_nightterrors.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/mg_nightterrors.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/mg_nightterrors.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/mg_nightterrors.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/mg_nightterrors.webp"
+  },
+  {
     "name": "mg_nimafa_2_final",
     "src": "https://newpage-community.github.io/csgo-map-images/images/mg_nimafa_2_final.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/mg_nimafa_2_final.jpg",
