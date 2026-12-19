@@ -33240,6 +33240,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_vertigo_militia_b1_3_12.webp"
   },
   {
+    "name": "ze_vholume",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/ze_vholume.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/ze_vholume.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/ze_vholume.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/ze_vholume.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/ze_vholume.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/ze_vholume.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_vholume.webp"
+  },
+  {
     "name": "ze_vietnam_p",
     "src": "https://newpage-community.github.io/csgo-map-images/images/ze_vietnam_p.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/ze_vietnam_p.jpg",
