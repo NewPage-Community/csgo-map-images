@@ -7170,6 +7170,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_hb_smieszneznaczki.webp"
   },
   {
+    "name": "kz_hb_sountain",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_hb_sountain.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_hb_sountain.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_hb_sountain.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_hb_sountain.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_hb_sountain.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_hb_sountain.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_hb_sountain.webp"
+  },
+  {
     "name": "kz_hb_wangdefa",
     "src": "https://newpage-community.github.io/csgo-map-images/images/kz_hb_wangdefa.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/kz_hb_wangdefa.jpg",
@@ -11410,6 +11420,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_rumzor.webp"
   },
   {
+    "name": "kz_runeward",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_runeward.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_runeward.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_runeward.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_runeward.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_runeward.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_runeward.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_runeward.webp"
+  },
+  {
     "name": "kz_rush2sk8",
     "src": "https://newpage-community.github.io/csgo-map-images/images/kz_rush2sk8.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/kz_rush2sk8.jpg",
@@ -14488,6 +14508,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_xiaobitu.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_xiaobitu.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_xiaobitu.webp"
+  },
+  {
+    "name": "kz_xibalba",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_xibalba.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_xibalba.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_xibalba.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_xibalba.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_xibalba.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_xibalba.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_xibalba.webp"
   },
   {
     "name": "kz_xmas2008",
