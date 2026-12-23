@@ -6550,6 +6550,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_gary.webp"
   },
   {
+    "name": "kz_gasworkspark",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_gasworkspark.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_gasworkspark.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_gasworkspark.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_gasworkspark.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_gasworkspark.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_gasworkspark.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_gasworkspark.webp"
+  },
+  {
     "name": "kz_gemischte_gefuehlslagen",
     "src": "https://newpage-community.github.io/csgo-map-images/images/kz_gemischte_gefuehlslagen.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/kz_gemischte_gefuehlslagen.jpg",
@@ -11170,6 +11180,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_rectangle.webp"
   },
   {
+    "name": "kz_redemption",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_redemption.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_redemption.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_redemption.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_redemption.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_redemption.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_redemption.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_redemption.webp"
+  },
+  {
     "name": "kz_redemption_csgo",
     "src": "https://newpage-community.github.io/csgo-map-images/images/kz_redemption_csgo.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/kz_redemption_csgo.jpg",
@@ -11258,6 +11278,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_retreat.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_retreat.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_retreat.webp"
+  },
+  {
+    "name": "kz_retribution",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_retribution.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_retribution.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_retribution.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_retribution.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_retribution.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_retribution.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_retribution.webp"
   },
   {
     "name": "kz_retribution_v2_final",
