@@ -4290,6 +4290,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_cf_juliet.webp"
   },
   {
+    "name": "kz_cf_kiwi",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_cf_kiwi.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_cf_kiwi.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_cf_kiwi.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_cf_kiwi.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_cf_kiwi.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_cf_kiwi.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_cf_kiwi.webp"
+  },
+  {
     "name": "kz_cf_powerplant",
     "src": "https://newpage-community.github.io/csgo-map-images/images/kz_cf_powerplant.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/kz_cf_powerplant.jpg",
@@ -18938,6 +18948,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/surf_dank.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/surf_dank.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/surf_dank.webp"
+  },
+  {
+    "name": "surf_dark",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/surf_dark.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/surf_dark.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/surf_dark.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/surf_dark.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/surf_dark.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/surf_dark.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/surf_dark.webp"
   },
   {
     "name": "surf_deadline",
