@@ -26710,6 +26710,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_hive_complex_v1_2_1.webp"
   },
   {
+    "name": "ze_hive_complex_xyy",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/ze_hive_complex_xyy.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/ze_hive_complex_xyy.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/ze_hive_complex_xyy.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/ze_hive_complex_xyy.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/ze_hive_complex_xyy.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/ze_hive_complex_xyy.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_hive_complex_xyy.webp"
+  },
+  {
     "name": "ze_hl2_episodic_escape_f2",
     "src": "https://newpage-community.github.io/csgo-map-images/images/ze_hl2_episodic_escape_f2.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/ze_hl2_episodic_escape_f2.jpg",
@@ -30720,6 +30730,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_resonance_cascade_p3_fix.webp"
   },
   {
+    "name": "ze_retribution",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/ze_retribution.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/ze_retribution.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/ze_retribution.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/ze_retribution.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/ze_retribution.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/ze_retribution.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_retribution.webp"
+  },
+  {
     "name": "ze_retribution_pf",
     "src": "https://newpage-community.github.io/csgo-map-images/images/ze_retribution_pf.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/ze_retribution_pf.jpg",
@@ -31878,6 +31898,16 @@
     "webp": "https://newpage-community.github.io/csgo-map-images/webp/ze_standart_map_csgo_b1.webp",
     "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/ze_standart_map_csgo_b1.webp",
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_standart_map_csgo_b1.webp"
+  },
+  {
+    "name": "ze_standart_map_final_fix",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/ze_standart_map_final_fix.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/ze_standart_map_final_fix.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/ze_standart_map_final_fix.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/ze_standart_map_final_fix.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/ze_standart_map_final_fix.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/ze_standart_map_final_fix.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/ze_standart_map_final_fix.webp"
   },
   {
     "name": "ze_star_wars_prequel_f1",
