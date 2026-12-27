@@ -11940,6 +11940,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_skiz.webp"
   },
   {
+    "name": "kz_sklaps",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/kz_sklaps.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/kz_sklaps.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/kz_sklaps.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/kz_sklaps.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/kz_sklaps.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/kz_sklaps.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/kz_sklaps.webp"
+  },
+  {
     "name": "kz_sky_lake",
     "src": "https://newpage-community.github.io/csgo-map-images/images/kz_sky_lake.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/kz_sky_lake.jpg",
