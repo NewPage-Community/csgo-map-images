@@ -17840,6 +17840,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_school.webp"
   },
   {
+    "name": "sc_site",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_site.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_site.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_site.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_site.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_site.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_site.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_site.webp"
+  },
+  {
     "name": "sc_ward",
     "src": "https://newpage-community.github.io/csgo-map-images/images/sc_ward.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/sc_ward.jpg",
