@@ -17770,6 +17770,86 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sahara_cs2_real.webp"
   },
   {
+    "name": "sc_backrooms",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_backrooms.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_backrooms.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_backrooms.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_backrooms.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_backrooms.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_backrooms.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_backrooms.webp"
+  },
+  {
+    "name": "sc_dryport",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_dryport.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_dryport.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_dryport.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_dryport.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_dryport.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_dryport.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_dryport.webp"
+  },
+  {
+    "name": "sc_farm",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_farm.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_farm.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_farm.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_farm.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_farm.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_farm.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_farm.webp"
+  },
+  {
+    "name": "sc_lobby",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_lobby.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_lobby.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_lobby.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_lobby.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_lobby.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_lobby.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_lobby.webp"
+  },
+  {
+    "name": "sc_office",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_office.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_office.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_office.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_office.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_office.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_office.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_office.webp"
+  },
+  {
+    "name": "sc_pines",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_pines.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_pines.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_pines.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_pines.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_pines.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_pines.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_pines.webp"
+  },
+  {
+    "name": "sc_school",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_school.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_school.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_school.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_school.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_school.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_school.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_school.webp"
+  },
+  {
+    "name": "sc_ward",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_ward.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_ward.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_ward.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_ward.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_ward.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_ward.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_ward.webp"
+  },
+  {
     "name": "ship_ren",
     "src": "https://newpage-community.github.io/csgo-map-images/images/ship_ren.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/ship_ren.jpg",
