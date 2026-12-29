@@ -17800,6 +17800,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_farm.webp"
   },
   {
+    "name": "sc_level94",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_level94.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_level94.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_level94.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_level94.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_level94.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_level94.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_level94.webp"
+  },
+  {
     "name": "sc_lobby",
     "src": "https://newpage-community.github.io/csgo-map-images/images/sc_lobby.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/sc_lobby.jpg",
