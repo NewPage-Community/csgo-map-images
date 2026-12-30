@@ -15180,6 +15180,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/mg_betweentimes_cs2.webp"
   },
   {
+    "name": "mg_blanc",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/mg_blanc.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/mg_blanc.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/mg_blanc.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/mg_blanc.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/mg_blanc.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/mg_blanc.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/mg_blanc.webp"
+  },
+  {
     "name": "mg_blueray_csgo_fix",
     "src": "https://newpage-community.github.io/csgo-map-images/images/mg_blueray_csgo_fix.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/mg_blueray_csgo_fix.jpg",
