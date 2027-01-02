@@ -15640,6 +15640,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/mg_ecliptic_v4.webp"
   },
   {
+    "name": "mg_enicourse",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/mg_enicourse.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/mg_enicourse.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/mg_enicourse.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/mg_enicourse.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/mg_enicourse.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/mg_enicourse.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/mg_enicourse.webp"
+  },
+  {
     "name": "mg_escape_castle_v2_d",
     "src": "https://newpage-community.github.io/csgo-map-images/images/mg_escape_castle_v2_d.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/mg_escape_castle_v2_d.jpg",
