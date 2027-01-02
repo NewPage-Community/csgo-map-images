@@ -17930,6 +17930,16 @@
     "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_lobby.webp"
   },
   {
+    "name": "sc_mirage",
+    "src": "https://newpage-community.github.io/csgo-map-images/images/sc_mirage.jpg",
+    "full": "https://newpage-community.github.io/csgo-map-images/images/sc_mirage.jpg",
+    "medium": "https://newpage-community.github.io/csgo-map-images/mediums/sc_mirage.jpg",
+    "thumb": "https://newpage-community.github.io/csgo-map-images/thumbnails/sc_mirage.jpg",
+    "webp": "https://newpage-community.github.io/csgo-map-images/webp/sc_mirage.webp",
+    "webp_medium": "https://newpage-community.github.io/csgo-map-images/webp/mediums/sc_mirage.webp",
+    "webp_thumb": "https://newpage-community.github.io/csgo-map-images/webp/thumbs/sc_mirage.webp"
+  },
+  {
     "name": "sc_office",
     "src": "https://newpage-community.github.io/csgo-map-images/images/sc_office.jpg",
     "full": "https://newpage-community.github.io/csgo-map-images/images/sc_office.jpg",
